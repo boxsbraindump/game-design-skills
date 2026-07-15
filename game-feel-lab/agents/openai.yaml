@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Feel Lab"
+  short_description: "Tune controls, feedback, camera, and impact"
+  default_prompt: "Use $game-feel-lab to diagnose the controls and impact feel of this prototype."

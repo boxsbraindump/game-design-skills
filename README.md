@@ -1,110 +1,184 @@
-# Game Design Lenses Skill
+# Game Design Skills
 
-一个用于游戏设计分析、原型规划、玩法诊断和 playtest 复盘的 Codex skill。
+A Codex skill pack for game design critique, prototype planning, game feel analysis, fun diagnosis, systems design, and playtest synthesis.
 
-这个 skill 综合了四本经典游戏设计书的核心思想：
+这是一套面向游戏创作者的 Codex skills。它综合了四本经典游戏设计书的核心思想，并把它们拆成更容易调用的专项工具。
 
 - Jesse Schell - *The Art of Game Design: A Book of Lenses*
 - Raph Koster - *Theory of Fun for Game Design*
 - Tynan Sylvester - *Designing Games: A Guide to Engineering Experiences*
 - Steve Swink - *Game Feel*
 
-它不是书籍摘录，也不是原书替代品，而是把这些书的设计思想整理成可执行的游戏设计检查流程。
+This repository does not reproduce the books. It provides original, practical workflows inspired by their design ideas.
 
-## What It Does
+## Skill Pack Structure
 
-`game-design-lenses` 可以帮助你：
+```text
+game-design-skills/
+  README.md
+  game-design-index/
+  game-design-lenses/
+  game-concept-lenses/
+  game-fun-patterns/
+  game-systems-emotion/
+  game-feel-lab/
+  game-playtest-diagnostics/
+  game-prototype-planner/
+```
 
-- 评估一个游戏点子是否有清晰的核心乐趣
-- 把模糊概念整理成目标体验和核心循环
-- 诊断 demo 或原型为什么不好玩
-- 改进动作、移动、攻击、镜头、反馈等游戏手感
-- 整理 playtest 反馈并决定下一轮该测什么
-- 判断哪些功能应该保留、砍掉或推迟
-- 为下一版原型制定更小、更明确的验证目标
+## Skills
 
-## Core Ideas
+### `$game-design-index`
 
-这个 skill 使用四组设计镜头：
+Use this when you do not know which skill to call.
 
-### 1. Experience Lens
+It routes your request to the right design lens:
 
-来自 Jesse Schell。
+- concept
+- fun and learning
+- systems and emotion
+- game feel
+- playtest diagnosis
+- prototype planning
 
-先定义玩家应该获得什么体验，再判断机制、美术、声音、故事和 UI 是否共同服务这个体验。
+Example:
 
-### 2. Learning / Fun Lens
+```text
+Use $game-design-index 帮我判断这个游戏点子应该先从哪个角度分析。
+```
 
-来自 Raph Koster。
+### `$game-design-lenses`
 
-把乐趣理解为玩家学习模式、形成假设、练习、掌握和遇到变化的过程。
+The original all-in-one skill.
 
-### 3. Experience Engineering Lens
+Use it when you want a general game design critique based on all four books.
 
-来自 Tynan Sylvester。
+Example:
 
-分析规则、资源、风险、信息、激励和反馈如何稳定制造玩家情绪。
+```text
+Use $game-design-lenses 帮我评估这个动作解谜游戏的核心循环。
+```
 
-### 4. Game Feel Lens
+### `$game-concept-lenses`
 
-来自 Steve Swink。
+Inspired mainly by Jesse Schell.
 
-检查输入响应、运动曲线、碰撞、动画、镜头、音效和反馈是否让游戏动作有触感。
+Use it for early concepts, core fantasy, target player experience, theme/mechanic coherence, and game pitch clarity.
+
+Example:
+
+```text
+Use $game-concept-lenses 帮我把这个模糊点子整理成核心承诺和核心循环。
+```
+
+### `$game-fun-patterns`
+
+Inspired mainly by Raph Koster.
+
+Use it when a game feels boring, repetitive, too easy, too confusing, or when you want to understand what players are learning.
+
+Example:
+
+```text
+Use $game-fun-patterns 分析为什么这个采集-升级-打怪循环 5 分钟后就腻了。
+```
+
+### `$game-systems-emotion`
+
+Inspired mainly by Tynan Sylvester.
+
+Use it for rules, resources, risks, rewards, incentives, uncertainty, depth, balance, and emotional outcomes.
+
+Example:
+
+```text
+Use $game-systems-emotion 帮我分析这个资源系统会制造什么玩家情绪。
+```
+
+### `$game-feel-lab`
+
+Inspired mainly by Steve Swink.
+
+Use it for movement, combat, input response, camera, hit feedback, animation timing, polish, and tactile game feel.
+
+Example:
+
+```text
+Use $game-feel-lab 帮我诊断为什么跳跃很飘、攻击没有打击感。
+```
+
+### `$game-playtest-diagnostics`
+
+Use it to turn messy playtest notes into clear design decisions.
+
+Example:
+
+```text
+Use $game-playtest-diagnostics 整理这些测试反馈，并告诉我下一版应该优先改什么。
+```
+
+### `$game-prototype-planner`
+
+Use it to decide what the next prototype should test and how to scope it.
+
+Example:
+
+```text
+Use $game-prototype-planner 帮我决定下一版最小可玩原型应该做什么。
+```
 
 ## Installation
 
-把 `game-design-lenses` 文件夹放到你的 Codex skills 目录中：
+Copy the skill folders you want into your Codex skills directory.
+
+macOS / Linux:
 
 ```text
-~/.codex/skills/game-design-lenses
+~/.codex/skills/
 ```
 
-Windows 示例：
+Windows:
 
 ```text
-C:\Users\<YourName>\.codex\skills\game-design-lenses
+C:\Users\<YourName>\.codex\skills\
 ```
 
-目录结构应类似：
+For the full pack, copy every folder whose name starts with `game-` except `.git`.
+
+Expected installed structure:
 
 ```text
-game-design-lenses/
-  SKILL.md
-  agents/
-    openai.yaml
-  references/
-    book-lenses.md
+~/.codex/skills/
+  game-design-index/
+  game-design-lenses/
+  game-concept-lenses/
+  game-fun-patterns/
+  game-systems-emotion/
+  game-feel-lab/
+  game-playtest-diagnostics/
+  game-prototype-planner/
 ```
 
-## Usage
+## Recommended Usage
 
-在 Codex 中使用：
+If you are not sure where to start:
 
 ```text
-Use $game-design-lenses 帮我评估这个游戏点子：
-玩家是一名梦境修理工，需要进入不同人的梦里修复坏掉的记忆。
+Use $game-design-index ...
 ```
 
-也可以用于诊断具体问题：
+If you know the exact problem:
 
 ```text
-Use $game-design-lenses 帮我诊断：
-我的俯视角动作 roguelike 战斗很乱，玩家不知道自己为什么死。
-核心动作是闪避、近战、吸收敌人能力。
+Use $game-feel-lab ...
+Use $game-fun-patterns ...
+Use $game-playtest-diagnostics ...
 ```
 
-或者整理 playtest：
+## Prompt Template
 
 ```text
-Use $game-design-lenses 帮我整理 playtest 反馈：
-3 个玩家不知道死亡原因，2 个玩家觉得奖励不明显，1 个玩家喜欢闪避反击。
-下一版我应该优先改什么？
-```
-
-## Recommended Prompt Format
-
-```text
-Use $game-design-lenses 帮我分析：
+Use $game-design-index 帮我分析：
 游戏类型：
 玩家扮演：
 核心动作：
@@ -113,31 +187,29 @@ Use $game-design-lenses 帮我分析：
 我想得到：
 ```
 
-不需要每一项都填满。这个 skill 的作用就是帮助你把模糊想法整理成可执行的设计判断。
+You do not need to fill every field. The skills are designed to help clarify messy or early ideas.
 
-## Example Outputs
+## Design Philosophy
 
-它通常会输出：
+This pack is organized by real design tasks rather than by book title.
 
-- 目标体验
-- 当前核心循环
-- 最有价值的设计机会
-- 风险和未知
-- 下一个最小原型
-- playtest 问题
-- 推荐实验
-- 成功信号
+The books are the intellectual source. The skills are working tools.
 
-## Notes
+In practice, creators usually ask:
 
-本项目是对四本游戏设计书的原创综合和实战化整理。
+- Why is this not fun?
+- Why does combat feel bad?
+- What should I prototype next?
+- Why are players confused?
+- Does this concept have a strong core?
 
-它不会包含原书长篇内容，也不用于替代阅读原书。建议在真正深入学习游戏设计时阅读原书，并把这个 skill 当成日常设计工作中的检查工具。
+So each skill maps to one of those practical questions.
 
 ## License
 
-如果你公开发布，可以根据自己的偏好选择许可证。常见选择：
+Choose a license before broader public release.
 
-- MIT License：适合希望别人自由使用和修改
-- CC BY 4.0：适合偏知识整理/文档型项目，并要求署名
-- All Rights Reserved：适合暂时不想开放复用
+Recommended options:
+
+- MIT License for broad reuse and modification.
+- CC BY 4.0 for a documentation/knowledge style release with attribution.

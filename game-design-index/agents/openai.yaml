@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Design Index"
+  short_description: "Route game design questions to the right lens"
+  default_prompt: "Use $game-design-index to decide which game design lens should analyze my game idea."

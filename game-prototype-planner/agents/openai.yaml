@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Prototype Planner"
+  short_description: "Scope the next prototype around the riskiest unknown"
+  default_prompt: "Use $game-prototype-planner to choose the smallest next prototype for this game."

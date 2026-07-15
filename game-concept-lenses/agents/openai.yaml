@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Concept Lenses"
+  short_description: "Clarify fantasy, loop, and player experience"
+  default_prompt: "Use $game-concept-lenses to evaluate this early game idea in Chinese."

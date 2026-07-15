@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Fun Patterns"
+  short_description: "Diagnose fun, boredom, mastery, and learning"
+  default_prompt: "Use $game-fun-patterns to explain why this game loop is or is not fun."

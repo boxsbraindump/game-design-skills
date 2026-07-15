@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Systems Emotion"
+  short_description: "Connect rules, rewards, risks, and emotion"
+  default_prompt: "Use $game-systems-emotion to analyze how this mechanic creates player emotion."

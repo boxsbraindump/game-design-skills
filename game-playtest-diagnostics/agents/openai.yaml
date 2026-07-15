@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Playtest Diagnostics"
+  short_description: "Turn player feedback into design decisions"
+  default_prompt: "Use $game-playtest-diagnostics to summarize these playtest notes and choose next fixes."
