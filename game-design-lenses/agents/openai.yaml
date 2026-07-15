@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Design Lenses"
+  short_description: "Game design critique and prototype lenses"
+  default_prompt: "Use $game-design-lenses to critique this game concept in Chinese and suggest the next prototype."
